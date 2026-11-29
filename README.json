@@ -19,7 +19,7 @@
             "open_issues": 226,
             "owner": "charmbracelet",
             "repo": "gum",
-            "stars": 24714,
+            "stars": 24720,
             "topics": [
               "bash",
               "shell"
@@ -43,7 +43,7 @@
             "open_issues": 1,
             "owner": "bashly-framework",
             "repo": "bashly",
-            "stars": 2464,
+            "stars": 2465,
             "topics": [
               "bash",
               "bash-scripting",
@@ -97,7 +97,7 @@
             "open_issues": 0,
             "owner": "sigoden",
             "repo": "argc",
-            "stars": 1184,
+            "stars": 1185,
             "topics": [
               "argc",
               "bash",
@@ -136,7 +136,7 @@
             "open_issues": 77,
             "owner": "jarro2783",
             "repo": "cxxopts",
-            "stars": 4830,
+            "stars": 4831,
             "topics": [
               "c-plus-plus",
               "option-parser",
@@ -161,7 +161,7 @@
             "open_issues": 86,
             "owner": "CLIUtils",
             "repo": "CLI11",
-            "stars": 4539,
+            "stars": 4540,
             "topics": [
               "cli",
               "cli-parser",
@@ -273,7 +273,7 @@
             "open_issues": 69,
             "owner": "docopt",
             "repo": "docopt.cpp",
-            "stars": 1090,
+            "stars": 1091,
             "topics": []
           },
           "first_seen": "2026-08-28T19:27:57.491Z"
@@ -388,7 +388,7 @@
             "open_issues": 160,
             "owner": "spectreconsole",
             "repo": "spectre.console",
-            "stars": 11722,
+            "stars": 11724,
             "topics": [
               "ansi-colors",
               "cli-parser",
@@ -416,7 +416,7 @@
             "language": "C#",
             "license": "MIT",
             "last_commit": "2026-11-26T21:31:10Z",
-            "open_issues": 53,
+            "open_issues": 55,
             "owner": "tui-cs",
             "repo": "Terminal.Gui",
             "stars": 11323,
@@ -447,11 +447,11 @@
             "id": 86743880,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-26T14:04:07Z",
+            "last_commit": "2026-11-28T17:22:13Z",
             "open_issues": 8,
             "owner": "Tyrrrz",
             "repo": "CliWrap",
-            "stars": 5016,
+            "stars": 5017,
             "topics": [
               "cli",
               "command-line",
@@ -488,7 +488,7 @@
             "open_issues": 322,
             "owner": "commandlineparser",
             "repo": "commandline",
-            "stars": 4815,
+            "stars": 4814,
             "topics": [
               "command-line",
               "dotnet",
@@ -509,11 +509,11 @@
             "id": 129934884,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-28T02:13:21Z",
+            "last_commit": "2026-11-28T16:24:53Z",
             "open_issues": 513,
             "owner": "dotnet",
             "repo": "command-line-api",
-            "stars": 3680,
+            "stars": 3681,
             "topics": [
               "command-line",
               "commandlineparser",
@@ -544,7 +544,7 @@
             "open_issues": 9,
             "owner": "natemcmaster",
             "repo": "CommandLineUtils",
-            "stars": 2268,
+            "stars": 2269,
             "topics": [
               "command-line",
               "dotnet",
@@ -565,7 +565,7 @@
             "id": 189863985,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-25T16:44:26Z",
+            "last_commit": "2026-11-28T17:29:27Z",
             "open_issues": 3,
             "owner": "Tyrrrz",
             "repo": "CliFx",
@@ -628,7 +628,7 @@
                 "open_issues": 237,
                 "owner": "quozd",
                 "repo": "awesome-dotnet",
-                "stars": 21741,
+                "stars": 21743,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -735,10 +735,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-07-11T00:43:07Z",
-            "open_issues": 517,
+            "open_issues": 518,
             "owner": "spf13",
             "repo": "cobra",
-            "stars": 44866,
+            "stars": 44874,
             "topics": [
               "cli",
               "cli-app",
@@ -776,7 +776,7 @@
             "open_issues": 151,
             "owner": "spf13",
             "repo": "viper",
-            "stars": 30560,
+            "stars": 30572,
             "topics": []
           },
           "first_seen": "2026-08-28T19:27:57.491Z"
@@ -794,10 +794,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-16T15:54:35Z",
-            "open_issues": 52,
+            "open_issues": 54,
             "owner": "urfave",
             "repo": "cli",
-            "stars": 24331,
+            "stars": 24332,
             "topics": [
               "cli",
               "command-line",
@@ -822,8 +822,8 @@
             "id": 128887107,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-22T04:36:17Z",
-            "open_issues": 70,
+            "last_commit": "2026-11-28T16:55:34Z",
+            "open_issues": 69,
             "owner": "alecthomas",
             "repo": "kong",
             "stars": 3210,
@@ -952,8 +952,8 @@
             "id": 513661015,
             "language": "Go",
             "license": "Unlicense",
-            "last_commit": "2026-11-23T21:43:38Z",
-            "open_issues": 14,
+            "last_commit": "2026-11-29T09:53:43Z",
+            "open_issues": 13,
             "owner": "avamsi",
             "repo": "climate",
             "stars": 166,
@@ -1010,7 +1010,7 @@
                 "open_issues": 97,
                 "owner": "avelino",
                 "repo": "awesome-go",
-                "stars": 196489,
+                "stars": 196675,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1122,7 +1122,7 @@
             "open_issues": 196,
             "owner": "remkop",
             "repo": "picocli",
-            "stars": 5458,
+            "stars": 5460,
             "topics": [
               "annotations",
               "ansi",
@@ -1161,7 +1161,7 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-02T18:17:31Z",
-            "open_issues": 104,
+            "open_issues": 105,
             "owner": "cbeust",
             "repo": "jcommander",
             "stars": 2024,
@@ -1260,7 +1260,7 @@
             "open_issues": 29,
             "owner": "vadimdemedes",
             "repo": "ink",
-            "stars": 40339,
+            "stars": 40340,
             "topics": [
               "cli",
               "command-line",
@@ -1288,7 +1288,7 @@
             "open_issues": 7,
             "owner": "tj",
             "repo": "commander.js",
-            "stars": 28472,
+            "stars": 28473,
             "topics": []
           },
           "first_seen": "2026-08-28T19:27:57.491Z"
@@ -1306,10 +1306,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-27T18:34:41Z",
-            "open_issues": 17,
+            "open_issues": 18,
             "owner": "SBoudrias",
             "repo": "Inquirer.js",
-            "stars": 21642,
+            "stars": 21641,
             "topics": [
               "cli",
               "command-line",
@@ -1335,7 +1335,7 @@
             "id": 14210523,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T21:29:16Z",
+            "last_commit": "2026-11-29T05:33:56Z",
             "open_issues": 201,
             "owner": "yargs",
             "repo": "yargs",
@@ -1479,7 +1479,7 @@
             "open_issues": 43,
             "owner": "arcanis",
             "repo": "clipanion",
-            "stars": 1258,
+            "stars": 1257,
             "topics": [
               "cli",
               "typescript"
@@ -1626,7 +1626,7 @@
             "open_issues": 41,
             "owner": "ajalt",
             "repo": "clikt",
-            "stars": 3028,
+            "stars": 3030,
             "topics": [
               "argument-parser",
               "argument-parsing",
@@ -1922,11 +1922,11 @@
             "id": 1398630,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-28T12:13:02Z",
+            "last_commit": "2026-11-29T15:41:36Z",
             "open_issues": 0,
             "owner": "symfony",
             "repo": "console",
-            "stars": 9811,
+            "stars": 9813,
             "topics": [
               "cli",
               "command-line",
@@ -2134,10 +2134,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-07-01T08:19:02Z",
-            "open_issues": 232,
+            "open_issues": 233,
             "owner": "google",
             "repo": "python-fire",
-            "stars": 28230,
+            "stars": 28228,
             "topics": [
               "cli",
               "python"
@@ -2161,7 +2161,7 @@
             "open_issues": 83,
             "owner": "pallets",
             "repo": "click",
-            "stars": 17852,
+            "stars": 17851,
             "topics": [
               "cli",
               "click",
@@ -2364,7 +2364,7 @@
             "open_issues": 28,
             "owner": "brentyi",
             "repo": "tyro",
-            "stars": 1151,
+            "stars": 1152,
             "topics": [
               "argparse",
               "argument-parsing",
@@ -2665,7 +2665,7 @@
                 "open_issues": 14,
                 "owner": "markets",
                 "repo": "awesome-ruby",
-                "stars": 14190,
+                "stars": 14192,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -2700,11 +2700,11 @@
             "id": 600886023,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-27T18:26:17Z",
-            "open_issues": 174,
+            "last_commit": "2026-11-28T21:53:02Z",
+            "open_issues": 169,
             "owner": "ratatui",
             "repo": "ratatui",
-            "stars": 23464,
+            "stars": 23467,
             "topics": [
               "cli",
               "ratatui",
@@ -2730,10 +2730,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T20:53:17Z",
-            "open_issues": 454,
+            "open_issues": 456,
             "owner": "clap-rs",
             "repo": "clap",
-            "stars": 16934,
+            "stars": 16943,
             "topics": [
               "argument-parser",
               "argument-parsing",
@@ -2831,8 +2831,8 @@
             "id": 608903906,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-24T05:10:41Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-28T19:53:31Z",
+            "open_issues": 3,
             "owner": "moonrepo",
             "repo": "starbase",
             "stars": 150,
@@ -2862,7 +2862,7 @@
             "open_issues": 164,
             "owner": "apple",
             "repo": "swift-argument-parser",
-            "stars": 3815,
+            "stars": 3817,
             "topics": [
               "cli",
               "command-line",
@@ -2960,7 +2960,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:13:21.116Z",
+    "last_updated": "2026-11-29T16:19:10.773Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collection of tools to build beautiful command line interface in different languages",
